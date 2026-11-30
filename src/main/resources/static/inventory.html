@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet"><title>Inventory | Inventra</title></head>
+<body data-page="inventory" data-title="Inventory" data-crumb="Inventory">
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+  <div class="main">
+    <header class="topbar" id="topbar"></header>
+    <main class="content">
+      <div class="row g-3 mb-4">
+        <div class="col-6 col-xl-3"><div class="stat-card"><div class="stat-icon gold"><i class="bi bi-stack"></i></div><div><div class="stat-label">Units on hand</div><div class="stat-value" id="iUnits">...</div></div></div></div>
+        <div class="col-6 col-xl-3"><div class="stat-card"><div class="stat-icon"><i class="bi bi-check2-circle"></i></div><div><div class="stat-label">In stock</div><div class="stat-value" id="iIn">...</div></div></div></div>
+        <div class="col-6 col-xl-3"><div class="stat-card"><div class="stat-icon amber"><i class="bi bi-exclamation-triangle"></i></div><div><div class="stat-label">Low stock</div><div class="stat-value" id="iLow">...</div></div></div></div>
+        <div class="col-6 col-xl-3"><div class="stat-card"><div class="stat-icon red"><i class="bi bi-x-octagon"></i></div><div><div class="stat-label">Out of stock</div><div class="stat-value" id="iOut">...</div></div></div></div>
+      </div>
+
+      <section class="panel mb-4">
+        <div class="panel-head"><div><h2 class="panel-title">Stock Levels</h2><p class="panel-sub" id="stockCount">Loading...</p></div>
+          <div style="min-width:200px"><select id="iFilter" class="form-select form-select-sm" aria-label="Filter by stock status">
+            <option value="">All stock levels</option><option value="LOW_STOCK">Low Stock</option><option value="OUT_OF_STOCK">Out of Stock</option><option value="IN_STOCK">In Stock</option></select></div></div>
+        <div class="table-responsive mt-2"><table class="table table-hover pms-table"><thead><tr><th>ID</th><th>Product</th><th>Category</th><th class="num">Qty</th><th>Level</th><th>Status</th><th class="num">Value</th><th class="text-end">Action</th></tr></thead>
+          <tbody id="stockBody"><tr><td colspan="8" class="text-center text-muted py-5"><span class="spinner-border spinner-border-sm me-2"></span>Loading inventory...</td></tr></tbody></table></div>
+        <div id="stockEmpty" class="empty-state d-none"><i class="bi bi-boxes"></i><h3>Nothing to show</h3><p>No products match this stock level.</p></div>
+      </section>
+
+      <section class="panel mb-4" id="categories">
+        <div class="panel-head"><div><h2 class="panel-title">Categories</h2><p class="panel-sub">Product count, units and value per category</p></div></div>
+        <div class="table-responsive mt-2"><table class="table table-hover pms-table"><thead><tr><th>Category</th><th class="num">Products</th><th class="num">Units</th><th class="num">Inventory value</th></tr></thead>
+          <tbody id="catBody"></tbody></table></div>
+      </section>
+
+      <div class="modal fade" id="adjustModal" tabindex="-1" aria-labelledby="adjTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-sm"><div class="modal-content">
+          <div class="modal-header"><h2 class="modal-title fs-5" id="adjTitle">Adjust Stock</h2><button class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
+          <div class="modal-body">
+            <p class="fw-semibold mb-3" id="adjName"></p>
+            <label class="form-label" for="adjQty">New quantity</label>
+            <input id="adjQty" type="number" min="0" step="1" class="form-control"><div class="invalid-feedback">Enter a whole number, 0 or more.</div>
+            <div class="mt-3 d-flex align-items-center gap-2"><span class="form-text m-0">Status:</span><span id="adjPreview"></span></div>
+          </div>
+          <div class="modal-footer"><button class="btn btn-outline-secondary" data-bs-dismiss="modal">Cancel</button><button class="btn btn-primary" id="adjSave">Update</button></div>
+        </div></div>
+      </div>
+    </main>
+  </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/app.js"></script>
+<script src="js/inventory.js"></script>
+</body></html>
