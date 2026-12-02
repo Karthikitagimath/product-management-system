@@ -4,4 +4,5 @@ deleteproduct :- https://github.com/Karthikitagimath/product-management-system/b
 update-product :- https://github.com/Karthikitagimath/product-management-system/blob/master/Updateproduct.png
 add-product :- https://github.com/Karthikitagimath/product-management-system/blob/master/addproduct.png
 categorywise-report :- https://github.com/Karthikitagimath/product-management-system/blob/master/categorywisereport.png
+Mysql-rows :- https://github.com/Karthikitagimath/product-management-system/blob/master/my-sql-rows.png
 
