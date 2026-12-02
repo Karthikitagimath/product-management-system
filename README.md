@@ -5,4 +5,4 @@ update-product :- https://github.com/Karthikitagimath/product-management-system/
 add-product :- https://github.com/Karthikitagimath/product-management-system/blob/master/addproduct.png
 categorywise-report :- https://github.com/Karthikitagimath/product-management-system/blob/master/categorywisereport.png
 Mysql-rows :- https://github.com/Karthikitagimath/product-management-system/blob/master/my-sql-rows.png
-
+Productdetails :-https://github.com/Karthikitagimath/product-management-system/blob/master/productdetails.png
