@@ -2,4 +2,4 @@ All products :- https://github.com/Karthikitagimath/product-management-system/bl
 pricewise :- https://github.com/Karthikitagimath/product-management-system/blob/master/pricewisereport.png
 deleteproduct :- https://github.com/Karthikitagimath/product-management-system/blob/master/Deleteproduct.png
 update-product :- https://github.com/Karthikitagimath/product-management-system/blob/master/Updateproduct.png
-
+add-product :- https://github.com/Karthikitagimath/product-management-system/blob/master/addproduct.png
