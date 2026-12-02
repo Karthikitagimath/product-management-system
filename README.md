@@ -6,3 +6,4 @@ add-product :- https://github.com/Karthikitagimath/product-management-system/blo
 categorywise-report :- https://github.com/Karthikitagimath/product-management-system/blob/master/categorywisereport.png
 Mysql-rows :- https://github.com/Karthikitagimath/product-management-system/blob/master/my-sql-rows.png
 Productdetails :-https://github.com/Karthikitagimath/product-management-system/blob/master/productdetails.png
+Stockwise-report :- https://github.com/Karthikitagimath/product-management-system/blob/master/stockwisereport.png
