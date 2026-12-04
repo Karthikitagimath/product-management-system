@@ -103,3 +103,12 @@ Verification checklist: add, list, get, update, delete, three reports, search, i
 
 ## 9. Note on screenshots
 Screenshots of the running app and DB rows must be taken on your machine after starting MySQL; none are bundled.
+## 10. Author Details
+
+**Name:** Karthik P Itagimath
+
+**USN:** 4AL24CS099
+
+**Department:** Computer Science and Engineering
+
+**College:** Alva's Institute of Engineering and Technology, Moodubidire, Karnataka.
