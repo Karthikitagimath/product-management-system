@@ -1,38 +1,10 @@
-<<<<<<< HEAD
-=======
-
-Application Screenshots :
-
-
-All products :-
-https://github.com/Karthikitagimath/product-management-system/blob/master/Allproducts.png
-pricewise :-
-https://github.com/Karthikitagimath/product-management-system/blob/master/pricewisereport.png
-deleteproduct :- 
-https://github.com/Karthikitagimath/product-management-system/blob/master/Deleteproduct.png
-update-product :-
-https://github.com/Karthikitagimath/product-management-system/blob/master/Updateproduct.png
-add-product :- 
-https://github.com/Karthikitagimath/product-management-system/blob/master/addproduct.png
-categorywise-report :- https://github.com/Karthikitagimath/product-management-system/blob/master/categorywisereport.png
-Mysql-rows :-
-https://github.com/Karthikitagimath/product-management-system/blob/master/my-sql-rows.png
-Productdetails :-
-https://github.com/Karthikitagimath/product-management-system/blob/master/productdetails.png
-Stockwise-report :-
-https://github.com/Karthikitagimath/product-management-system/blob/master/stockwisereport.png
-=======
->>>>>>> 32ae72c (Resolve README conflict and add screenshots)
 # Product Management System
 
 A full-stack Product Management System built using Spring Boot 3, Java 17, MySQL, Bootstrap 5 and Vanilla JavaScript. It provides product management, inventory tracking, search and reporting through a web dashboard and REST APIs.
 
 ## 1. Key Features
 
-- Add new products.
-- View all products.
-- Update existing product details.
-- Delete products.
+- Add, view, update and delete products.
 - Search products.
 - Track product inventory and stock status.
 - Generate category-wise reports.
@@ -63,35 +35,16 @@ A full-stack Product Management System built using Spring Boot 3, Java 17, MySQL
 
 ## 4. Database Setup
 
-### Option A: Automatic Setup
-
 The application uses Hibernate with `ddl-auto=update` to create or update database tables when the application starts.
 
-The database connection can be configured through environment variables.
+Configure the database connection using the environment variables expected by your application.
 
-### Option B: Manual Setup
-
-Open MySQL Workbench and execute the SQL files provided in the project, if available:
-
-- `sql/schema.sql`
-- `sql/sample-data.sql` (optional)
-
-### Environment Variables
-
-Configure the following variables:
+Example local MySQL configuration:
 
 ```text
 DB_URL=jdbc:mysql://localhost:3306/product_management_db?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
 DB_USERNAME=root
 DB_PASSWORD=your_password
-```
-
-**Windows PowerShell:**
-
-```powershell
-$env:DB_URL="jdbc:mysql://localhost:3306/product_management_db?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC"
-$env:DB_USERNAME="root"
-$env:DB_PASSWORD="your_password"
 ```
 
 Never upload actual database passwords or credentials to GitHub.
@@ -216,15 +169,8 @@ Test the following operations:
 8. Search products
 9. Delete product
 
-Check database records using:
-
-```sql
-SELECT * FROM Products;
-```
-
 A curl smoke test is available in `docs/test-api.sh`.
 
-<<<<<<< HEAD
 ## 9. Live Demo
 
 The application is deployed on Railway.
@@ -234,53 +180,6 @@ The application is deployed on Railway.
 https://product-management-system-production-26d7047b.up.railway.app
 
 ## 10. Application Screenshots
-
-### All Products
-
-![All Products](https://raw.githubusercontent.com/Karthikitagimath/product-management-system/master/Allproducts.png)
-
-### Add Product
-
-![Add Product](https://raw.githubusercontent.com/Karthikitagimath/product-management-system/master/addproduct.png)
-
-### Update Product
-
-![Update Product](https://raw.githubusercontent.com/Karthikitagimath/product-management-system/master/Updateproduct.png)
-
-### Delete Product
-
-![Delete Product](https://raw.githubusercontent.com/Karthikitagimath/product-management-system/master/Deleteproduct.png)
-
-### Product Details
-
-![Product Details](https://raw.githubusercontent.com/Karthikitagimath/product-management-system/master/productdetails.png)
-
-### Price-wise Report
-
-![Price-wise Report](https://raw.githubusercontent.com/Karthikitagimath/product-management-system/master/pricewisereport.png)
-
-### Category-wise Report
-
-![Category-wise Report](https://raw.githubusercontent.com/Karthikitagimath/product-management-system/master/categorywisereport.png)
-
-### Stock-wise Report
-
-![Stock-wise Report](https://raw.githubusercontent.com/Karthikitagimath/product-management-system/master/stockwisereport.png)
-
-### MySQL Database Records
-
-![MySQL Rows](https://raw.githubusercontent.com/Karthikitagimath/product-management-system/master/my-sql-rows.png)
-
-## 11. Author
-
-**Karthik P Itagimath**
-
-USN: 4AL24CS099
-
-GitHub: https://github.com/Karthikitagimath
-=======
-
-## 7. Application Screenshots
 
 ### All Products
 ![All Products](screenshots/Allproducts.png)
@@ -308,10 +207,11 @@ GitHub: https://github.com/Karthikitagimath
 
 ### MySQL Database Records
 ![MySQL Rows](screenshots/my-sql-rows.png)
-## 8. Author
+
+## 11. Author
 
 **Karthik P Itagimath**
 
-GitHub: [Karthikitagimath](https://github.com/Karthikitagimath)
+USN: 4AL24CS099
 
->>>>>>> 32ae72c (Resolve README conflict and add screenshots)
+GitHub: https://github.com/Karthikitagimath
