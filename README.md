@@ -1,3 +1,28 @@
+<<<<<<< HEAD
+=======
+
+Application Screenshots :
+
+
+All products :-
+https://github.com/Karthikitagimath/product-management-system/blob/master/Allproducts.png
+pricewise :-
+https://github.com/Karthikitagimath/product-management-system/blob/master/pricewisereport.png
+deleteproduct :- 
+https://github.com/Karthikitagimath/product-management-system/blob/master/Deleteproduct.png
+update-product :-
+https://github.com/Karthikitagimath/product-management-system/blob/master/Updateproduct.png
+add-product :- 
+https://github.com/Karthikitagimath/product-management-system/blob/master/addproduct.png
+categorywise-report :- https://github.com/Karthikitagimath/product-management-system/blob/master/categorywisereport.png
+Mysql-rows :-
+https://github.com/Karthikitagimath/product-management-system/blob/master/my-sql-rows.png
+Productdetails :-
+https://github.com/Karthikitagimath/product-management-system/blob/master/productdetails.png
+Stockwise-report :-
+https://github.com/Karthikitagimath/product-management-system/blob/master/stockwisereport.png
+=======
+>>>>>>> 32ae72c (Resolve README conflict and add screenshots)
 # Product Management System
 
 A full-stack Product Management System built using Spring Boot 3, Java 17, MySQL, Bootstrap 5 and Vanilla JavaScript. It provides product management, inventory tracking, search and reporting through a web dashboard and REST APIs.
@@ -199,6 +224,7 @@ SELECT * FROM Products;
 
 A curl smoke test is available in `docs/test-api.sh`.
 
+<<<<<<< HEAD
 ## 9. Live Demo
 
 The application is deployed on Railway.
@@ -252,3 +278,40 @@ https://product-management-system-production-26d7047b.up.railway.app
 USN: 4AL24CS099
 
 GitHub: https://github.com/Karthikitagimath
+=======
+
+## 7. Application Screenshots
+
+### All Products
+![All Products](screenshots/Allproducts.png)
+
+### Add Product
+![Add Product](screenshots/addproduct.png)
+
+### Update Product
+![Update Product](screenshots/Updateproduct.png)
+
+### Delete Product
+![Delete Product](screenshots/Deleteproduct.png)
+
+### Product Details
+![Product Details](screenshots/productdetails.png)
+
+### Price-wise Report
+![Price-wise Report](screenshots/pricewisereport.png)
+
+### Category-wise Report
+![Category-wise Report](screenshots/categorywisereport.png)
+
+### Stock-wise Report
+![Stock-wise Report](screenshots/stockwisereport.png)
+
+### MySQL Database Records
+![MySQL Rows](screenshots/my-sql-rows.png)
+## 8. Author
+
+**Karthik P Itagimath**
+
+GitHub: [Karthikitagimath](https://github.com/Karthikitagimath)
+
+>>>>>>> 32ae72c (Resolve README conflict and add screenshots)
