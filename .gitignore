@@ -2,3 +2,5 @@ target/
 .idea/
 .vscode/
 *.iml
+product_management_db.sql
+product_management_db_utf8.sql
