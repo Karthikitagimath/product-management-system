@@ -1,82 +1,101 @@
-<<<<<<< HEAD
-Application Screenshots :
-
-
-All products :-
-https://github.com/Karthikitagimath/product-management-system/blob/master/Allproducts.png
-pricewise :-
-https://github.com/Karthikitagimath/product-management-system/blob/master/pricewisereport.png
-deleteproduct :- 
-https://github.com/Karthikitagimath/product-management-system/blob/master/Deleteproduct.png
-update-product :-
-https://github.com/Karthikitagimath/product-management-system/blob/master/Updateproduct.png
-add-product :- 
-https://github.com/Karthikitagimath/product-management-system/blob/master/addproduct.png
-categorywise-report :- https://github.com/Karthikitagimath/product-management-system/blob/master/categorywisereport.png
-Mysql-rows :-
-https://github.com/Karthikitagimath/product-management-system/blob/master/my-sql-rows.png
-Productdetails :-
-https://github.com/Karthikitagimath/product-management-system/blob/master/productdetails.png
-Stockwise-report :-
-https://github.com/Karthikitagimath/product-management-system/blob/master/stockwisereport.png
-=======
 # Product Management System
 
 A full-stack Product Management System built using Spring Boot 3, Java 17, MySQL, Bootstrap 5 and Vanilla JavaScript. It provides product management, inventory tracking, search and reporting through a web dashboard and REST APIs.
 
-## 1. Requirements
+## 1. Key Features
 
-- JDK 17+
-- Maven 3.8+
+- Add new products.
+- View all products.
+- Update existing product details.
+- Delete products.
+- Search products.
+- Track product inventory and stock status.
+- Generate category-wise reports.
+- Generate price-wise reports.
+- Generate stock-wise reports.
+- REST API integration.
+- MySQL database connectivity.
+
+## 2. Technologies Used
+
+| Component | Technology |
+|---|---|
+| Frontend | HTML, CSS, Bootstrap 5, JavaScript |
+| Backend | Java 17, Spring Boot 3 |
+| Database | MySQL 8 |
+| ORM | Spring Data JPA, Hibernate |
+| Build Tool | Maven |
+| API Testing | Postman |
+| Deployment | Railway |
+| Version Control | Git and GitHub |
+
+## 3. Requirements
+
+- JDK 17 or later
+- Maven 3.8 or later
 - MySQL 8
 - MySQL Workbench (optional)
 
-## 2. Database Setup
+## 4. Database Setup
 
-**Option A: Automatic setup**
+### Option A: Automatic Setup
 
-The JDBC URL uses `createDatabaseIfNotExist=true`, and `ddl-auto=update` creates the `Products` table when the application starts.
+The application uses Hibernate with `ddl-auto=update` to create or update database tables when the application starts.
 
-**Option B: Manual setup**
+The database connection can be configured through environment variables.
 
-Open MySQL Workbench and execute:
+### Option B: Manual Setup
+
+Open MySQL Workbench and execute the SQL files provided in the project, if available:
+
 - `sql/schema.sql`
 - `sql/sample-data.sql` (optional)
 
-Configure your database credentials using environment variables:
+### Environment Variables
+
+Configure the following variables:
 
 ```text
-DB_HOST=localhost
-DB_PORT=3306
+DB_URL=jdbc:mysql://localhost:3306/product_management_db?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
 DB_USERNAME=root
 DB_PASSWORD=your_password
 ```
 
-Windows PowerShell:
+**Windows PowerShell:**
 
 ```powershell
+$env:DB_URL="jdbc:mysql://localhost:3306/product_management_db?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC"
+$env:DB_USERNAME="root"
 $env:DB_PASSWORD="your_password"
 ```
 
-Linux/macOS:
+Never upload actual database passwords or credentials to GitHub.
+
+## 5. How to Run the Application
+
+### Clone the Repository
 
 ```bash
-export DB_PASSWORD=your_password
+git clone https://github.com/Karthikitagimath/product-management-system.git
+cd product-management-system
 ```
 
-## 3. Run the Application
-
-Run from the project directory:
+### Run the Application
 
 ```bash
 mvn spring-boot:run
 ```
 
-Open `http://localhost:8080` in your browser.
+Alternatively, run the `ProductManagementApplication` class using Eclipse, IntelliJ IDEA or VS Code.
 
-You can also run the `ProductManagementApplication` class from Eclipse, IntelliJ IDEA or VS Code.
+Open your browser:
 
-**Frontend pages:**
+```text
+http://localhost:8080
+```
+
+### Frontend Pages
+
 - `/index.html` - Dashboard
 - `/products.html` - Product management
 - `/inventory.html` - Inventory
@@ -84,7 +103,7 @@ You can also run the `ProductManagementApplication` class from Eclipse, IntelliJ
 
 The frontend uses Bootstrap, Bootstrap Icons and Inter from CDNs. An internet connection is required for these resources.
 
-## 4. Architecture
+## 6. Application Architecture
 
 The application follows a layered architecture:
 
@@ -107,12 +126,13 @@ MySQL Database
 - **Database:** Stores product information in MySQL.
 - **GlobalExceptionHandler:** Handles application errors.
 
-Stock status is calculated on the server:
+### Stock Status Rules
+
 - More than 10: `IN_STOCK`
 - 1 to 10: `LOW_STOCK`
 - 0: `OUT_OF_STOCK`
 
-## 5. REST API
+## 7. REST API Endpoints
 
 Base URL: `/api/v1/products`
 
@@ -128,13 +148,14 @@ Base URL: `/api/v1/products`
 | Stock report | GET | `/api/v1/products/reports/stock?status=` | 200 |
 | Search products | GET | `/api/v1/products/search?name=` | 200 |
 
-**Common error responses:**
+### Common Error Responses
+
 - 400: Invalid data or parameters
 - 404: Product not found
 - 409: Duplicate product
 - 500: Unexpected server error
 
-### Sample POST request
+### Sample POST Request
 
 ```json
 {
@@ -146,7 +167,7 @@ Base URL: `/api/v1/products`
 }
 ```
 
-## 6. Postman Testing
+## 8. Postman Testing
 
 Import the collection:
 
@@ -159,6 +180,7 @@ http://localhost:8080
 ```
 
 Test the following operations:
+
 1. Add product
 2. Add invalid product
 3. Add duplicate product
@@ -169,7 +191,7 @@ Test the following operations:
 8. Search products
 9. Delete product
 
-Check database records in MySQL Workbench:
+Check database records using:
 
 ```sql
 SELECT * FROM Products;
@@ -177,38 +199,56 @@ SELECT * FROM Products;
 
 A curl smoke test is available in `docs/test-api.sh`.
 
-## 7. Application Screenshots
+## 9. Live Demo
+
+The application is deployed on Railway.
+
+**Live Application:**
+
+https://product-management-system-production-26d7047b.up.railway.app
+
+## 10. Application Screenshots
 
 ### All Products
-![All Products](Allproducts.png)
+
+![All Products](https://raw.githubusercontent.com/Karthikitagimath/product-management-system/master/Allproducts.png)
 
 ### Add Product
-![Add Product](addproduct.png)
+
+![Add Product](https://raw.githubusercontent.com/Karthikitagimath/product-management-system/master/addproduct.png)
 
 ### Update Product
-![Update Product](Updateproduct.png)
+
+![Update Product](https://raw.githubusercontent.com/Karthikitagimath/product-management-system/master/Updateproduct.png)
 
 ### Delete Product
-![Delete Product](Deleteproduct.png)
+
+![Delete Product](https://raw.githubusercontent.com/Karthikitagimath/product-management-system/master/Deleteproduct.png)
 
 ### Product Details
-![Product Details](productdetails.png)
+
+![Product Details](https://raw.githubusercontent.com/Karthikitagimath/product-management-system/master/productdetails.png)
 
 ### Price-wise Report
-![Price-wise Report](pricewisereport.png)
+
+![Price-wise Report](https://raw.githubusercontent.com/Karthikitagimath/product-management-system/master/pricewisereport.png)
 
 ### Category-wise Report
-![Category-wise Report](categorywisereport.png)
+
+![Category-wise Report](https://raw.githubusercontent.com/Karthikitagimath/product-management-system/master/categorywisereport.png)
 
 ### Stock-wise Report
-![Stock-wise Report](stockwisereport.png)
+
+![Stock-wise Report](https://raw.githubusercontent.com/Karthikitagimath/product-management-system/master/stockwisereport.png)
 
 ### MySQL Database Records
-![MySQL Rows](my-sql-rows.png)
 
-## 8. Author
+![MySQL Rows](https://raw.githubusercontent.com/Karthikitagimath/product-management-system/master/my-sql-rows.png)
+
+## 11. Author
 
 **Karthik P Itagimath**
 
-GitHub: [Karthikitagimath](https://github.com/Karthikitagimath)
->>>>>>> master
+USN: 4AL24CS099
+
+GitHub: https://github.com/Karthikitagimath
