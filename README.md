@@ -178,35 +178,34 @@ The application is deployed on Railway.
 **Live Application:**
 
 https://product-management-system-production-26d7047b.up.railway.app
-
 ## 10. Application Screenshots
 
 ### All Products
-![All Products](Allproducts.png)
+![All Products](screenshots/Allproducts.png)
 
 ### Add Product
-![Add Product](addproduct.png)
+![Add Product](screenshots/addproduct.png)
 
 ### Update Product
-![Update Product](Updateproduct.png)
+![Update Product](screenshots/Updateproduct.png)
 
 ### Delete Product
-![Delete Product](Deleteproduct.png)
+![Delete Product](screenshots/Deleteproduct.png)
 
 ### Product Details
-![Product Details](productdetails.png)
+![Product Details](screenshots/productdetails.png)
 
 ### Price-wise Report
-![Price-wise Report](pricewisereport.png)
+![Price-wise Report](screenshots/pricewisereport.png)
 
 ### Category-wise Report
-![Category-wise Report](categorywisereport.png)
+![Category-wise Report](screenshots/categorywisereport.png)
 
 ### Stock-wise Report
-![Stock-wise Report](stockwisereport.png)
+![Stock-wise Report](screenshots/stockwisereport.png)
 
 ### MySQL Database Records
-![MySQL Rows](my-sql-rows.png)
+![MySQL Rows](screenshots/my-sql-rows.png)
 ## 11. Author
 
 **Karthik P Itagimath**
