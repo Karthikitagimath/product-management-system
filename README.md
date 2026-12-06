@@ -182,32 +182,31 @@ https://product-management-system-production-26d7047b.up.railway.app
 ## 10. Application Screenshots
 
 ### All Products
-![All Products](screenshots/Allproducts.png)
+![All Products](Allproducts.png)
 
 ### Add Product
-![Add Product](screenshots/addproduct.png)
+![Add Product](addproduct.png)
 
 ### Update Product
-![Update Product](screenshots/Updateproduct.png)
+![Update Product](Updateproduct.png)
 
 ### Delete Product
-![Delete Product](screenshots/Deleteproduct.png)
+![Delete Product](Deleteproduct.png)
 
 ### Product Details
-![Product Details](screenshots/productdetails.png)
+![Product Details](productdetails.png)
 
 ### Price-wise Report
-![Price-wise Report](screenshots/pricewisereport.png)
+![Price-wise Report](pricewisereport.png)
 
 ### Category-wise Report
-![Category-wise Report](screenshots/categorywisereport.png)
+![Category-wise Report](categorywisereport.png)
 
 ### Stock-wise Report
-![Stock-wise Report](screenshots/stockwisereport.png)
+![Stock-wise Report](stockwisereport.png)
 
 ### MySQL Database Records
-![MySQL Rows](screenshots/my-sql-rows.png)
-
+![MySQL Rows](my-sql-rows.png)
 ## 11. Author
 
 **Karthik P Itagimath**
